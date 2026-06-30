@@ -1,2 +1,0 @@
-i ma learning git
-
